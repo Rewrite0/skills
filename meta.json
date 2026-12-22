@@ -84,6 +84,12 @@
       "skills": {
         "coco-humanizer-zh": ".agents/skills/coco-humanizer-zh"
       }
+    },
+    "googlechrome-modern-web-guidance": {
+      "url": "https://github.com/googlechrome/modern-web-guidance",
+      "skills": {
+        "modern-web-guidance": "skills/modern-web-guidance"
+      }
     }
   },
   "manual": []
